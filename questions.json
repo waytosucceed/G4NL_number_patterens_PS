@@ -1,0 +1,224 @@
+{
+  "heading": "Number patterns",
+  "topics": [
+    {
+      "heading": "Number patterns",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Choose the best option for missing numbers:<br> 4, 9, 14, 19, __, __",
+    "options": [
+      { "text": "22, 26" },
+      { "text": "24, 29" },
+      { "text": "23, 28" },
+      { "text": "21, 25" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the best option for missing numbers:<br> 120, 110, 100, __, __",
+    "options": [
+      { "text": "80, 70" },
+      { "text": "90, 80" },
+      { "text": "95, 85" },
+      { "text": "85, 75" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "What are the next numbers in the following pattern?<br> 7, 17, 27, 37, __, __",
+    "options": [
+      { "text": "45, 55" },
+      { "text": "47, 57" },
+      { "text": "46, 56" },
+      { "text": "48, 58" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What is the next number in the following pattern?<br> 300, 280, 260, 240, __",
+    "options": [
+      { "text": "200" },
+      { "text": "210" },
+      { "text": "220" },
+      { "text": "230" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "What are the next numbers in the following pattern?<br> 8, 13, 18, 23, __, __",
+    "options": [
+      { "text": "14, 25" },
+      { "text": "36, 44" },
+      { "text": "18, 28" },
+      { "text": "28, 33" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "What are the next numbers in the following pattern?<br> 70, 58, 46, 34, ___, ___",
+    "options": [
+      { "text": "18, 8" },
+      { "text": "19, 7" },
+      { "text": "22, 10" },
+      { "text": "24, 12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "State true or false:<br> 40, 35, 30, 25 is a subtraction pattern with rule –5.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "State true or false:<br> 8, 16, 24, 32 is an addition pattern with rule +8.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "State true or false:<br> In subtraction patterns, numbers can sometimes increase.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "State true or false:<br> 2, 4, 8, 16 is an addition pattern.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Who is Right?<br> Pattern: 9, 12, 15, 18<br>Ben says the rule is +2, and Noah says the rule is +3.",
+    "options": [
+      { "text": "Ben" },
+      { "text": "Noah" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Who is Right?<br> Pattern: 56, 47, 38, 29<br>Lily is saying that the rule of pattern is +9.”<br>And Catherine is saying that the rule of pattern is -9",
+    "options": [
+      { "text": "Lily" },
+      { "text": "Catherine" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Who is Right?<br> Pattern: 132, 119, 106, 93<br>Oliver is saying that the rule of pattern is –13.<br>And Henry is saying that the rule of pattern is –12.",
+    "options": [
+      { "text": "Oliver" },
+      { "text": "Henry" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Who is Right? <br>Pattern: 223, 240, 257, 274<br>Jack is saying that the rule of pattern is +16.<br>And Charlie is saying that the rule of pattern is +17.",
+    "options": [
+      { "text": "Jack" },
+      { "text": "Charlie" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "What will be the amount in the next compartment?<br><img width='60%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "$24" },
+      { "text": "$25" },
+      { "text": "$26" },
+      { "text": "$30" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "What will be the last number?<br><img width='40%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "42" },
+      { "text": "44" },
+      { "text": "46" },
+      { "text": "47" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "What will be the next number?<br><img width='50%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "30" },
+      { "text": "31" },
+      { "text": "32" },
+      { "text": "33" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "What will be the next number?<br><img width='50%' src='./assests/images/4.png'>",
+    "options": [
+      { "text": "221" },
+      { "text": "223" },
+      { "text": "225" },
+      { "text": "226" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "What will be the next number?<br><img width='50%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "70" },
+      { "text": "71" },
+      { "text": "72" },
+      { "text": "73" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "What will be the next number?<br><img width='50%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "179" },
+      { "text": "180" },
+      { "text": "181" },
+      { "text": "183" }
+    ],
+    "answer": 3
+  }
+]
+
+      
+    }
+  ]
+}
